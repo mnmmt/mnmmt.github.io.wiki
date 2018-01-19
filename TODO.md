@@ -3,7 +3,7 @@
 
 ## Chrism
 
-* [ ] Finishing the code for the Medic
+* [ ] Finishing the code for the Medic (knob paging)
 * [x] ~Email Alwyn about PCB designs~
 
 ## Finished
