@@ -4,5 +4,6 @@
 ## Chrism
 
 * [ ] Finishing the code for the Medic
-
 * [ ] Email Alwyn about PCB designs
+
+## Finished
