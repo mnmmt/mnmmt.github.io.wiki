@@ -3,8 +3,8 @@
 
 ## Chrism
 
-* [ ] Finishing the code for the Medic (knob paging)
-* [ ] Research & order smooth no-detent rotary encoders
+* [x] Finishing the code for the Medic (knob paging)
+* [x] Research & order smooth no-detent rotary encoders
 * [x] ~Email Alwyn about PCB designs~
 
 ## Finished
