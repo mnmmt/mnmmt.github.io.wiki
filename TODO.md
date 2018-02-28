@@ -18,7 +18,17 @@
 * [ ] Ponder Designs for Lozenge Decal
 
 ## Chrism
+
+   * SVG Polyp waving
+   * Research tag tracking solution
+
+ * bzzt
+   * Marketing vector sheet
+   * Complete RPi hat mock
+   * RPi hat schematic
+   * Contact 
+
 * [ ] Tinker with Raspberry Pi HAT, Linux code & interface.
-* [ ] Ponder Designs for Lozenge Decal.
+* [ ] 
 
 ## Finished
