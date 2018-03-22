@@ -1,6 +1,7 @@
 
 ## Next Week's Tasks
 
+* [ ] 10 mins compile images for Joel
 * [ ] 10 mins peruse of A Touch of Code
 * [ ] 10 minutes Talk to Shawn/access to social media 
 * [ ] 10 mins Link Dims Facebook to Mnmmt
