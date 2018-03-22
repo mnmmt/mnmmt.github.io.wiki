@@ -1,13 +1,17 @@
 
 ## Next Week's Tasks
 
-* [ ] 15 minutes Skype with Shawn ( medic, raspberry pi hat, content)
 * [ ] 10 mins peruse of A Touch of Code
-* [ ] 20 mins Chrism - basic software project setup for installation
-* [ ] 20 mins Dimity - Research A4 submission, Examples of similar installations/Aesthetics.
-* [ ] 20 mins Projector Demo - Basic Project
-* [ ] 15 mins Dimity - Research Packaging/Aesthetics
-* [ ] 15 mins Chrism - Content for Shawn
+* [ ] 10 minutes Talk to Shawn/access to social media 
+* [ ] 10 mins Link Dims Facebook to Mnmmt
+* [ ] 10 mins Chrism find articles for Pure data and Raspberry pi hats
+* [ ] 10 mins Chrism setup Wordpress - make things easier for Shawn
+* [ ] 10mins Dims Investigate Patreon
+* [ ] 10mins Together investigate controllers on etsy
+* [ ] 5mins Dim show n tell melbs projection art
+* [ ] 15 min play with shapes on the projector
+* [ ] 5mins photos/writeup of meeting for social media
+
 
 ## Dim 
 * [ ] Pimp the Lozenge - Stick down cardboard pcb, noteboard/pencil/fabric on roof.
