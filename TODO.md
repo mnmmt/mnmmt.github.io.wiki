@@ -1,10 +1,12 @@
 
 ## Next Week's Tasks
 
-* [ ] 10 mins compile images for Joel
 * [ ] 10 mins peruse of A Touch of Code
-* [ ] 10 minutes Talk to Shawn/access to social media 
-* [ ] 10 mins Link Dims Facebook to Mnmmt
+* [ ] 15 Social Media/Scitech & email Alwyn
+* [ ] Debug Servo Tail
+* [ ] 11am Meeting w/Joel
+
+
 * [ ] 10 mins Chrism find articles for Pure data and Raspberry pi hats
 * [ ] 10 mins Chrism setup Wordpress - make things easier for Shawn
 * [ ] 10mins Dims Investigate Patreon
@@ -12,6 +14,12 @@
 * [ ] 5mins Dim show n tell melbs projection art
 * [ ] 15 min play with shapes on the projector
 * [ ] 5mins photos/writeup of meeting for social media
+
+de-bug dims scitech thing
+11am meet with joel
+figure out social media - Shawn
+Alwyn - files
+Scitech plans - bzzt
 
 
 ## Dim 
