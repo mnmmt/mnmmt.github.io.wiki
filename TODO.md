@@ -1,12 +1,12 @@
 ## Next Week's Tasks
 
 * [ ] 10 mins peruse of A Touch of Code
-* [ ] 10mins Demo of Hard hat
-* [ ] 10mins Product and sales Discussion: Medic and Hard hat (etsy?)
-* [ ] 10mins Email Alwyn and discuss Medic
-* [ ] 30mins Build 1 more prototype
-* [ ] 5mins Dim show n tell melbs projection art
-* [ ] 30mins Technical Time: Coding on Installation/Prototype/Website
+* [ ] Review files Alwyn sent: Email to Manufacturers for quotes
+* [ ] 20mins Hardhat: Figure out packaging, what will go in there, 
+* [ ] 20mins explanation/promo video
+* [ ] 10mins preorder stratedgy
+* [ ] 10mins Cost and time for parts shipment/building
+* [ ] 10mins Kat's Form to fill out + Email/Organising a skype meeting
 * [ ] 15mins Update Social Media and Website
 
 
