@@ -1,7 +1,7 @@
-* [ ] build two demos
-  * Plastimake
-* [ ] Packaging: Sticker, Box and Instruction sheet
-* [ ] Send demos to Modex and Fengus
+* [x] build two demos
+  * [x] Plastimake
+* [x] Packaging: Sticker, Box and Instruction sheet
+* [x] Send demos to Modex and Fengus
 * [ ] Design of Packaging.
 * [ ] Etsy Setup
 * [ ] Pre-order parts
