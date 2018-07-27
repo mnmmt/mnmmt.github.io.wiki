@@ -2,7 +2,9 @@
   * [x] Plastimake
 * [x] Packaging: Sticker, Box and Instruction sheet
 * [x] Send demos to Modex and Fengus
-* [ ] Design of Packaging.
+* [ ] Rebuild in A+ form factor
+* [ ] Fix enclosure design
+* [ ] Design of Packaging
 * [ ] Etsy Setup
 * [ ] Pre-order parts
 * [ ] Marketing: Chiptune sites and email pals/check list
