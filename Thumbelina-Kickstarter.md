@@ -1,4 +1,6 @@
 * [ ] Chrism: Onboarding Website - Get SCHMICKO! SUPER GOOD EXPERIENCE!
+ * [ ] Chrism: replace with cljs app.
+ * [ ] Chrism: use SVGs for interfaces.
 * [x] Chrism: Get the experience smooth on phones
 * [ ] Chrism: Midi Clock Sync
 * [ ] Chrism: Incoming Midi to set the values
