@@ -13,6 +13,7 @@
  * [ ] Chrism: Incoming Midi to set the values
  * [ ] Chrism: Incoming midi for the LED
  * [ ] Chrism: Fix the stuck buttons issue
+ * [ ] Chrism: test ferret build
 
 # D
 
