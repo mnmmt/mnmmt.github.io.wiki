@@ -1,5 +1,5 @@
 * [ ] Chrism: Onboarding Website - Get SCHMICKO! SUPER GOOD EXPERIENCE!
-* [ ] Chrism: Get the experience smooth on phones
+* [x] Chrism: Get the experience smooth on phones
 * [ ] Chrism: Midi Clock Sync
 * [ ] Chrism: Incoming Midi to set the values
 * [ ] Chrism: Incoming midi for the LED
