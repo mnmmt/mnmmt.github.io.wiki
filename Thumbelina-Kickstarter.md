@@ -1,34 +1,38 @@
+Social media posts.
+
 # C & D
 
- * [ ] Chrism & Dimity: Finished Units for Artist Play Day
- * [ ] Chrism & Dimity: Select which Artists we want - Fenris, Stina, Jake Steele, Ruby May, Jamilla, 
+ * [ ] Do a budget.
+ * [ ] Finished Units for Artist Play Day
+ * [ ] Select which Artists we want - Fenris, Stina, Jake Steele, Ruby May, Jamilla,
 
 # C
 
- * [ ] Chrism: Onboarding Website - Get SCHMICKO! SUPER GOOD EXPERIENCE!
-   * [ ] Chrism: replace with cljs app.
-   * [ ] Chrism: use SVGs for interfaces.
- * [x] Chrism: Get the experience smooth on phones
- * [ ] Chrism: Midi Clock Sync
- * [ ] Chrism: Incoming Midi to set the values
- * [ ] Chrism: Incoming midi for the LED
- * [ ] Chrism: Fix the stuck buttons issue
- * [ ] Chrism: test ferret build
+ * [ ] Onboarding Website - Get SCHMICKO! SUPER GOOD EXPERIENCE!
+   * [ ] replace with cljs app.
+   * [ ] use SVGs for interfaces.
+ * [x] Get the experience smooth on phones
+ * [ ] Midi Clock Sync
+ * [ ] Incoming Midi to set the values
+ * [ ] Incoming midi for the LED
+ * [ ] Fix the stuck buttons issue
+ * [ ] test ferret build
 
 # D
 
- * [ ] Dimity: Find Appropriate Venue for ARTIST PLAY DAY Somewhere in 2nd week of January. PVI Collective?
- * [ ] Dimity: Source Videographer & Editor + Costing. Blue Forrest Media?
- * [ ] Dimity: Storyboard for Video. 
- * [ ] Dimity: Commercial Standard Photos of Product w/Joel Advice
- * [ ] Dimity: Administer the Kickstarter page
- * [ ] Dimity: Source reliable Bagmaker
- * [ ] Dimity: Research embroidery/print options
- * [ ] Dimity: Packaging protection
- * [ ] Dimity: Perfect Bzzt Logo
+ * [ ] Sourcing resin solution.
+ * [ ] Find Appropriate Venue for ARTIST PLAY DAY Somewhere in 2nd week of January. PVI Collective?
+ * [ ] Source Videographer & Editor + Costing. Blue Forrest Media?
+ * [ ] Storyboard for Video. 
+ * [ ] Commercial Standard Photos of Product w/Joel Advice
+ * [ ] Administer the Kickstarter page
+ * [ ] Source reliable Bagmaker
+ * [ ] Research embroidery/print options
+ * [ ] Packaging protection
+ * [ ] Perfect Bzzt Logo
 
 # J
 
- * [ ] Joel: Instruction Card - Business Card Size Double Sided with Gold embellishment
- * [ ] Joel: Thumbelina Logo 
- * [ ] Joel: on presentation and Web presence.
+ * [ ] Instruction Card - Business Card Size Double Sided with Gold embellishment
+ * [ ] Thumbelina Logo 
+ * [ ] on presentation and Web presence.
