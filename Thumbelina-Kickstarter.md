@@ -12,6 +12,7 @@ Social media posts.
    * [ ] replace with cljs app.
    * [ ] use SVGs for interfaces.
  * [x] Get the experience smooth on phones
+ * [ ] Get rotary encoder software smoothing working without caps
  * [ ] Midi Clock Sync
  * [ ] Incoming Midi to set the values
  * [ ] Incoming midi for the LED
