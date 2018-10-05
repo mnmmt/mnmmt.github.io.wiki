@@ -18,7 +18,8 @@ Social media posts.
  * [ ] Incoming Midi to set the values
  * [ ] Incoming midi for the LED
  * [ ] Fix the stuck buttons issue
- * [ ] test ferret build
+ * [x] test ferret build
+ * [ ] ferret port
 
 # D
 
