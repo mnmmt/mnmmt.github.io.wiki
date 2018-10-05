@@ -13,6 +13,7 @@ Social media posts.
    * [ ] use SVGs for interfaces.
  * [x] Get the experience smooth on phones
  * [ ] Get rotary encoder software smoothing working without caps
+       test: https://github.com/brianlow/Rotary
  * [ ] Midi Clock Sync
  * [ ] Incoming Midi to set the values
  * [ ] Incoming midi for the LED
